@@ -5,4 +5,6 @@ Welcome to the mdml-py wiki! This project contains the Python implementation of 
 MDML is more fully described in [this publication](https://gkunapuli.github.io/publication/12mdmlECML):<br>
 G. Kunapuli and J. W. Shavlik. **Mirror Descent for Metric Learning: A Unified Approach**. _Twenty-Third European Conference on Machine Learning_ (ECML'12), Bristol, United Kingdom, September 24-29, 2012.
 
-**Note**: The Python implementation is still in the alpha. For the (more robust) code used on the experiments from the ECML paper above, check out the [MATLAB version](https://github.com/gkunapuli/mdml) of MDML.
+**Note**: The Python implementation is still in the alpha. For the (more robust) code used in the experiments from the ECML paper above, check out the [MATLAB version](https://github.com/gkunapuli/mdml) of MDML.
+
+More details coming!
